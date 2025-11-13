@@ -18,6 +18,14 @@ A small header-only starter project with modern C++ data structures.
     ├─ README.md
     └─ LICENSE
 
+## Design Principles
+
+* Static buffer: The capacity is compile-time fixed (Embedded system and performance friendly) – No heap allocation.
+
+* Wrap-around indexing: modulo arithmetic.
+
+* Iterator support: random-access iterator for STL compatibility.
+
 ## Building
 
 This project uses CMake and FetchContent to pull GoogleTest and Google Benchmark for tests and benchmarks.
@@ -39,6 +47,7 @@ Run benchmarks (after building):
 
 ## Example Usage
 
+```cpp
 #include "mcds/ring_buffer.hpp"
 #include <iostream>
 
@@ -54,5 +63,10 @@ int main() {
     for (auto& v : buffer)
         std::cout << v << " ";  // 20 30
 }
+```
 
 ## Notes
+
+
+## Reference
+[Gömülü sistemlerde Circular/Ring Buffer kullanımı ve tasarımı](https://serbayozkan.medium.com/g%C3%B6m%C3%BCl%C3%BC-sistemlerde-circular-ring-buffer-kullan%C4%B1m%C4%B1-ve-tasar%C4%B1m%C4%B1-8d3ae63c30e3)
