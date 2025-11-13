@@ -77,7 +77,14 @@ int main() {
 }
 ```
 
-## Notes
+## Troubleshooting
+
+- If you encounter with the  ```"cmake : The term 'cmake' is not recognized as the name of a cmdlet..."``` issue after cmake CLI operations, you may have no CMake dist.
+
+    - [Download](https://cmake.org/download/) CMake for appropriate OS.
+    - Extract folders from the .zip file (for example: ```cmake-4.1.2-windows-x86_64```)
+    - Move the extracted folder to the new appropriate path like ```C:\CMake```
+    - Open PowerShell and write ```[Environment]::SetEnvironmentVariable('Path', ([Environment]::GetEnvironmentVariable('Path','Machine') + ';' + 'C:\CMake\cmake-4.1.2-windows-x86_64\bin'), 'Machine')``` to set environment variable
 
 
 ## Reference
