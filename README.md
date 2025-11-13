@@ -55,7 +55,7 @@ cmake --build . --config Debug
 cmake -B build -S .
 cmake --build build
 ctest --test-dir build
-# ctest -C Release --output-on-failure
+ctest -C Release --output-on-failure
 ```
 
 
