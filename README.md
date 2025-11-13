@@ -36,7 +36,6 @@ This project uses CMake and FetchContent to pull [GoogleTest](https://github.com
 mkdir build; cd build
 cmake ..
 cmake --build . --config Release
-ctest -C Release --output-on-failure
 ```
 
 ### Run the main.cpp (Locale Test Example)
@@ -50,6 +49,15 @@ Or if using Debug configuration:
 cmake --build . --config Debug
 .\source\Debug\main.exe
 ```
+
+### Run the Google Tests
+```powershell
+cmake -B build -S .
+cmake --build build
+ctest --test-dir build
+# ctest -C Release --output-on-failure
+```
+
 
 ### Run benchmarks (after building):
 
