@@ -58,11 +58,12 @@ ctest --test-dir build
 ctest -C Release --output-on-failure
 ```
 
-
 ### Run benchmarks (after building):
 
 ```powershell
-.\bench_ring_buffer.exe
+cmake -B build -S .
+cmake --build build
+./build/bench_ring_buffer
 ```
 
 ## Example Usage
