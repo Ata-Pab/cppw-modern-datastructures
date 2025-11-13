@@ -29,3 +29,12 @@ include(GoogleTest)
 gtest_discover_tests(test_ring_buffer)
 
 # --- Benchmarks (Google Benchmark) ---
+include(FetchContent)
+FetchContent_Declare(
+  googlebenchmark
+  URL https://github.com/google/benchmark/archive/refs/tags/v1.8.3.zip
+)
+FetchContent_MakeAvailable(googlebenchmark)
+
+add_executable(bench_ring_buffer benchmarks/bench_ring_buffer.cpp)
+target_link_libraries(bench_ring_buffer PRIVATE mcds benchmark::benchmark)
