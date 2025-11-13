@@ -28,7 +28,7 @@ A small header-only starter project with modern C++ data structures.
 
 ## Building
 
-This project uses CMake and FetchContent to pull GoogleTest and Google Benchmark for tests and benchmarks.
+This project uses CMake and FetchContent to pull [GoogleTest](https://github.com/google/googletest) and Google Benchmark for tests and benchmarks.
 
 Basic build (out-of-source):
 
@@ -70,3 +70,5 @@ int main() {
 
 ## Reference
 [Gömülü sistemlerde Circular/Ring Buffer kullanımı ve tasarımı](https://serbayozkan.medium.com/g%C3%B6m%C3%BCl%C3%BC-sistemlerde-circular-ring-buffer-kullan%C4%B1m%C4%B1-ve-tasar%C4%B1m%C4%B1-8d3ae63c30e3)
+
+[lvalue/rvalue – move/copy assignment](https://www.geeksforgeeks.org/c/lvalue-and-rvalue-in-c-language/)
