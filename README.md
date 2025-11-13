@@ -30,7 +30,7 @@ A small header-only starter project with modern C++ data structures.
 
 This project uses CMake and FetchContent to pull [GoogleTest](https://github.com/google/googletest) and Google Benchmark for tests and benchmarks.
 
-Basic build (out-of-source):
+### Basic build (out-of-source):
 
 ```powershell
 mkdir build; cd build
@@ -39,7 +39,19 @@ cmake --build . --config Release
 ctest -C Release --output-on-failure
 ```
 
-Run benchmarks (after building):
+### Run the main.cpp (Locale Test Example)
+```powershell
+.\source\Release\main.exe
+```
+
+Or if using Debug configuration:
+
+```powershell
+cmake --build . --config Debug
+.\source\Debug\main.exe
+```
+
+### Run benchmarks (after building):
 
 ```powershell
 .\bench_ring_buffer.exe
