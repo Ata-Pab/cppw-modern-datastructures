@@ -29,7 +29,7 @@ namespace mcds
         The compiler can compute the result before the program runs.
         Useful for optimization, template parameters, array sizes, and more. */
         constexpr RingBuffer() = default;
-        constexpr ~RingBuffer() = default; /* C++20 only. A constexpr destructor in C++17 will cause compilation errors */
+        ~RingBuffer() = default; /* constexpr destructors require C++20 */
 
         /* Use noexcept to tell the compiler: This function is guaranteed not to throw any exceptions – Optimizaiton */
         constexpr bool empty() const noexcept { return size_ == 0; }
