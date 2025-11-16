@@ -56,6 +56,9 @@ cmake -B build -S .
 cmake --build build
 ctest --test-dir build
 ctest -C Release --output-on-failure
+# OR
+cd build
+cmake --build . --config Release --target test_ring_buffer bench_ring_buffer
 ```
 
 ### Run benchmarks (after building):
